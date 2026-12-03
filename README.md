@@ -38,7 +38,7 @@ Bridging **Operational Technology (OT)** and **Information Technology (IT)** —
 ---
 
 <details open>
-  <summary><h2>📐 Focus Areas &amp; Projects</h2></summary>
+  <summary><h2><img src="./assets/icons/layers.svg" width="20" height="20" align="absmiddle" alt="" />&nbsp; Focus Areas &amp; Projects</h2></summary>
 
   | Industrial Automation &amp; CAD | Full-Stack &amp; Software |
   | :--- | :--- |
@@ -55,9 +55,9 @@ Bridging **Operational Technology (OT)** and **Information Technology (IT)** —
 </details>
 
 <details open>
-  <summary><h2>🛠️ Tech Stack &amp; Favorite Tools</h2></summary>
+  <summary><h2><img src="./assets/icons/wrench.svg" width="20" height="20" align="absmiddle" alt="" />&nbsp; Tech Stack &amp; Favorite Tools</h2></summary>
 
-  <h3>⚙️ Automation, PLC &amp; CAD</h3>
+  <h3><img src="./assets/icons/cpu.svg" width="17" height="17" align="absmiddle" alt="" />&nbsp; Automation, PLC &amp; CAD</h3>
   <p>
     <img alt="Siemens TIA Portal" src="https://img.shields.io/badge/Siemens_TIA_Portal-161b22?style=flat-square&logo=siemens&logoColor=009999" />
     <img alt="AutoCAD Electrical" src="https://img.shields.io/badge/AutoCAD_Electrical-161b22?style=flat-square&logo=autodesk&logoColor=E51937" />
@@ -65,7 +65,7 @@ Bridging **Operational Technology (OT)** and **Information Technology (IT)** —
     <img alt="Autodesk Inventor" src="https://img.shields.io/badge/Autodesk_Inventor-161b22?style=flat-square&logo=autodesk&logoColor=F59E0B" />
   </p>
 
-  <h3>👨‍💻 Programming &amp; Markup Languages</h3>
+  <h3><img src="./assets/icons/code.svg" width="17" height="17" align="absmiddle" alt="" />&nbsp; Programming &amp; Markup Languages</h3>
   <p>
     <a href="https://github.com/search?q=user%3A8ricee+language%3Atypescript"><img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-161b22?style=flat-square&logo=typescript&logoColor=3178C6" /></a>
     <a href="https://github.com/search?q=user%3A8ricee+language%3Apython"><img alt="Python" src="https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=3776AB" /></a>
@@ -77,7 +77,7 @@ Bridging **Operational Technology (OT)** and **Information Technology (IT)** —
     <a href="https://github.com/search?q=user%3A8ricee+language%3Acss"><img alt="CSS3" src="https://img.shields.io/badge/CSS3-161b22?style=flat-square&logo=css3&logoColor=1572B6" /></a>
   </p>
 
-  <h3>🧰 Frameworks &amp; Libraries</h3>
+  <h3><img src="./assets/icons/boxes.svg" width="17" height="17" align="absmiddle" alt="" />&nbsp; Frameworks &amp; Libraries</h3>
   <p>
     <img alt="Next.js" src="https://img.shields.io/badge/Next.js-161b22?style=flat-square&logo=nextdotjs&logoColor=white" />
     <img alt="React" src="https://img.shields.io/badge/React-161b22?style=flat-square&logo=react&logoColor=61DAFB" />
@@ -85,7 +85,7 @@ Bridging **Operational Technology (OT)** and **Information Technology (IT)** —
     <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind_CSS-161b22?style=flat-square&logo=tailwindcss&logoColor=06B6D4" />
   </p>
 
-  <h3>🗄️ Databases, DevOps &amp; Tools</h3>
+  <h3><img src="./assets/icons/server.svg" width="17" height="17" align="absmiddle" alt="" />&nbsp; Databases, DevOps &amp; Tools</h3>
   <p>
     <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-161b22?style=flat-square&logo=postgresql&logoColor=4169E1" />
     <img alt="SQLite" src="https://img.shields.io/badge/SQLite-161b22?style=flat-square&logo=sqlite&logoColor=003B57" />
@@ -98,9 +98,9 @@ Bridging **Operational Technology (OT)** and **Information Technology (IT)** —
 </details>
 
 <details open>
-  <summary><h2>📊 Stats &amp; Activity</h2></summary>
+  <summary><h2><img src="./assets/icons/bar-chart.svg" width="20" height="20" align="absmiddle" alt="" />&nbsp; Stats &amp; Activity</h2></summary>
 
-  <h3>🔥 GitHub Streak</h3>
+  <h3><img src="./assets/icons/flame.svg" width="17" height="17" align="absmiddle" alt="" />&nbsp; GitHub Streak</h3>
   <p align="left">
     <a href="https://github.com/DenverCoder1/github-readme-streak-stats">
       <picture>
@@ -111,7 +111,7 @@ Bridging **Operational Technology (OT)** and **Information Technology (IT)** —
     </a>
   </p>
 
-  <h3>📈 GitHub Overview &amp; Top Languages</h3>
+  <h3><img src="./assets/icons/trending-up.svg" width="17" height="17" align="absmiddle" alt="" />&nbsp; GitHub Overview &amp; Top Languages</h3>
   <p align="left">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=8ricee&theme=github_dark" />
@@ -125,7 +125,7 @@ Bridging **Operational Technology (OT)** and **Information Technology (IT)** —
     </picture>
   </p>
 
-  <h3>🐍 Contribution Snake</h3>
+  <h3><img src="./assets/icons/activity.svg" width="17" height="17" align="absmiddle" alt="" />&nbsp; Contribution Snake</h3>
   <p>
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/8ricee/8ricee/output/github-contribution-grid-snake-dark.svg" />
@@ -134,7 +134,7 @@ Bridging **Operational Technology (OT)** and **Information Technology (IT)** —
     </picture>
   </p>
 
-  <h3>⚡ Recent GitHub Activity</h3>
+  <h3><img src="./assets/icons/zap.svg" width="17" height="17" align="absmiddle" alt="" />&nbsp; Recent GitHub Activity</h3>
 
   <!--START_SECTION:activity-->
   <!--END_SECTION:activity-->
@@ -142,7 +142,7 @@ Bridging **Operational Technology (OT)** and **Information Technology (IT)** —
 </details>
 
 <details>
-  <summary><h2>🧭 Engineering Principles</h2></summary>
+  <summary><h2><img src="./assets/icons/compass.svg" width="20" height="20" align="absmiddle" alt="" />&nbsp; Engineering Principles</h2></summary>
 
   - **Standards-First Engineering** — Adhere strictly to IEC 60617 / 81346, ISO drawing conventions, and clean semantic naming across hardware and software.
   - **OT–IT Convergence** — Treat PLC/CAD deliverables and software codebases with the same rigor: versioned, traceable, and modular.
