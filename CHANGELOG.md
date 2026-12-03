@@ -5,6 +5,16 @@ All notable changes to this GitHub Profile repository will be documented in this
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.1.0] - 2026-12-03
+
+### Added
+- Upgraded `README.md` with DenverCoder1-inspired interactive sections while preserving the Minimalist Engineering dark/light theme:
+  - Adaptive Typing SVG tagline (`readme-typing-svg`).
+  - Live GitHub Stars, Followers, Profile Views, and Email badges.
+  - Collapsible `<details>` sections for Focus Areas & Projects, categorized Tech Stack & Favorite Tools (with clickable language search badges), Stats & Activity, and Engineering Principles.
+  - Adaptive dark/light GitHub Streak, Overview Stats, and Top Languages cards.
+- Added `.github/workflows/activity.yml` (`Update Recent GitHub Activity`) to auto-update the `Recent GitHub Activity` section every 6 hours and via `workflow_dispatch`.
+
 ## [1.0.1] - 2026-12-03
 
 ### Added
