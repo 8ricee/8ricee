@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="100%" role="img" aria-label="8ricee — Industrial Automation and Full-Stack Software Engineer">
+  <defs>
+    <pattern id="grid-dark" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#21262d" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="accent-line-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#3fb950" stop-opacity="0.7"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1200" height="260" rx="8" fill="#0d1117"/>
+  <rect width="1200" height="260" rx="8" fill="url(#grid-dark)"/>
+
+  <!-- Inner Engineering Frame -->
+  <rect x="16" y="16" width="1168" height="228" rx="4" fill="none" stroke="#30363d" stroke-width="1.2"/>
+
+  <!-- Corner Registration Marks -->
+  <path d="M 16 32 L 16 16 L 32 16" fill="none" stroke="#58a6ff" stroke-width="2"/>
+  <path d="M 1168 16 L 1184 16 L 1184 32" fill="none" stroke="#58a6ff" stroke-width="2"/>
+  <path d="M 16 228 L 16 244 L 32 244" fill="none" stroke="#30363d" stroke-width="2"/>
+  <path d="M 1168 244 L 1184 244 L 1184 228" fill="none" stroke="#30363d" stroke-width="2"/>
+
+  <!-- Subtle Right-Side Schematic / Trace Motif -->
+  <g fill="none" stroke="#30363d" stroke-width="1.5" opacity="0.75">
+    <path d="M 860 64 L 940 64 L 972 96 L 1120 96"/>
+    <path d="M 890 130 L 960 130 L 992 162 L 1120 162"/>
+    <path d="M 920 196 L 1010 196 L 1042 162"/>
+    <path d="M 1010 64 L 1010 130"/>
+    <path d="M 1070 96 L 1070 196"/>
+    <rect x="932" y="120" width="20" height="20" rx="2" stroke="#58a6ff" stroke-opacity="0.45"/>
+    <circle cx="860" cy="64" r="3.5" fill="#58a6ff" fill-opacity="0.55" stroke="none"/>
+    <circle cx="1120" cy="96" r="3.5" fill="#3fb950" fill-opacity="0.65" stroke="none"/>
+    <circle cx="890" cy="130" r="3.5" fill="#30363d" stroke="none"/>
+    <circle cx="1120" cy="162" r="3.5" fill="#58a6ff" fill-opacity="0.55" stroke="none"/>
+    <circle cx="920" cy="196" r="3.5" fill="#3fb950" fill-opacity="0.55" stroke="none"/>
+    <circle cx="1010" cy="64" r="3" fill="#30363d" stroke="none"/>
+    <circle cx="1070" cy="196" r="3" fill="#30363d" stroke="none"/>
+  </g>
+
+  <!-- Top-Right Coordinate / Revision Tag -->
+  <text x="1156" y="42" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" letter-spacing="1.5" fill="#8b949e">REV 1.0 // OT + IT</text>
+
+  <!-- Main Typographic Hierarchy -->
+  <text x="56" y="68" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="2.2" fill="#58a6ff">ENGINEERING PROFILE // 8RICEE</text>
+
+  <text x="56" y="128" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="48" font-weight="700" letter-spacing="-0.8" fill="#f0f6fc">8ricee</text>
+
+  <text x="56" y="164" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="400" fill="#8b949e">Industrial Automation &amp; Full-Stack Software Engineer</text>
+
+  <!-- Divider Accent -->
+  <rect x="56" y="186" width="160" height="2" rx="1" fill="url(#accent-line-dark)"/>
+
+  <!-- Bottom Discipline Strip -->
+  <text x="56" y="218" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" letter-spacing="1.4" fill="#8b949e">SIEMENS TIA PORTAL · ACADE · ACAD · INVENTOR · NEXT.JS · TYPESCRIPT · PYTHON</text>
+</svg>
