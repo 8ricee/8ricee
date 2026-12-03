@@ -114,14 +114,14 @@ Bridging **Operational Technology (OT)** and **Information Technology (IT)** —
   <h3>📈 GitHub Overview &amp; Top Languages</h3>
   <p align="left">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=8ricee&show_icons=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=3fb950&text_color=c9d1d9" />
-      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=8ricee&show_icons=true&hide_border=true&bg_color=ffffff&title_color=0969da&icon_color=1a7f37&text_color=1f2328" />
-      <img alt="8ricee's GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=8ricee&show_icons=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=3fb950&text_color=c9d1d9" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=8ricee&theme=github_dark" />
+      <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=8ricee&theme=github" />
+      <img alt="8ricee's GitHub Stats" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=8ricee&theme=github_dark" />
     </picture>
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=8ricee&layout=compact&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" />
-      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=8ricee&layout=compact&hide_border=true&bg_color=ffffff&title_color=0969da&text_color=1f2328" />
-      <img alt="8ricee's Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=8ricee&layout=compact&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=8ricee&theme=github_dark" />
+      <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=8ricee&theme=github" />
+      <img alt="8ricee's Top Languages" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=8ricee&theme=github_dark" />
     </picture>
   </p>
 

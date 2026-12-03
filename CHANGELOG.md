@@ -5,6 +5,11 @@ All notable changes to this GitHub Profile repository will be documented in this
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.1.1] - 2026-12-03
+
+### Fixed
+- Replaced broken `github-readme-stats.vercel.app` Overview & Top Languages cards (`503 DEPLOYMENT_PAUSED`) with `github-profile-summary-cards.vercel.app` (`stats` and `most-commit-language` cards supporting `github_dark` / `github` themes).
+
 ## [1.1.0] - 2026-12-03
 
 ### Added
