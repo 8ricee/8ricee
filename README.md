@@ -137,6 +137,7 @@ Bridging **Operational Technology (OT)** and **Information Technology (IT)** —
   <h3><img src="./assets/icons/zap.svg" width="17" height="17" align="absmiddle" alt="" />&nbsp; Recent GitHub Activity</h3>
 
   <!--START_SECTION:activity-->
+1. 🚀 Published release [Halas v0.1.2](https://github.com/8ricee/halas/releases/tag/v0.1.2) in [8ricee/halas](https://github.com/8ricee/halas)
   <!--END_SECTION:activity-->
 
 </details>
